@@ -1,0 +1,19 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "ZLPhotoBrowser 示例" },
+    { "name": "EntryAbility_label", "value": "ZL 示例" },
+    { "name": "perm_media_reason", "value": "示例中选择照片和视频" },
+    { "name": "perm_camera_reason", "value": "示例中拍照" },
+    { "name": "sample_pick_images", "value": "选图（最多 9）" },
+    { "name": "sample_pick_videos", "value": "选视频（最长 120 秒）" },
+    { "name": "sample_pick_mix", "value": "图/视频互斥" },
+    { "name": "sample_pick_avatar", "value": "头像 1:1" },
+    { "name": "sample_pick_theme", "value": "橙色主题选图" },
+    { "name": "sample_edit", "value": "编辑上一张" },
+    { "name": "sample_status_idle", "value": "点下方按钮开始" },
+    { "name": "sample_result", "value": "已选 %d 项" },
+    { "name": "sample_cancelled", "value": "已取消" },
+    { "name": "sample_edited", "value": "已编辑" },
+    { "name": "sample_pick_hint", "value": "请先选一张图" }
+  ]
+}

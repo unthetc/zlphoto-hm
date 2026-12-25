@@ -1,0 +1,11 @@
+{
+  "name": "sample",
+  "version": "1.0.0",
+  "description": "ZLPhotoBrowser Harmony sample",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "zlphotobrowser_harmony": "file:../zlphotobrowser"
+  }
+}

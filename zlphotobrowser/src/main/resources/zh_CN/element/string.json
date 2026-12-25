@@ -1,0 +1,200 @@
+{
+  "string": [
+    {
+      "name": "zl_edit_done",
+      "value": "完成"
+    },
+    {
+      "name": "zl_edit_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "zl_edit_draw",
+      "value": "涂鸦"
+    },
+    {
+      "name": "zl_edit_clip",
+      "value": "裁剪"
+    },
+    {
+      "name": "zl_edit_text",
+      "value": "文字"
+    },
+    {
+      "name": "zl_edit_mosaic",
+      "value": "马赛克"
+    },
+    {
+      "name": "zl_edit_filter",
+      "value": "滤镜"
+    },
+    {
+      "name": "zl_edit_adjust",
+      "value": "调色"
+    },
+    {
+      "name": "zl_edit_eraser",
+      "value": "橡皮"
+    },
+    {
+      "name": "zl_edit_undo",
+      "value": "撤销"
+    },
+    {
+      "name": "zl_edit_redo",
+      "value": "重做"
+    },
+    {
+      "name": "zl_edit_text_placeholder",
+      "value": "输入文字"
+    },
+    {
+      "name": "zl_edit_text_confirm",
+      "value": "确定"
+    },
+    {
+      "name": "zl_edit_text_remove_tip",
+      "value": "拖到此处删除"
+    },
+    {
+      "name": "zl_edit_clip_square",
+      "value": "1:1"
+    },
+    {
+      "name": "zl_edit_clip_free",
+      "value": "自由"
+    },
+    {
+      "name": "zl_edit_clip_apply",
+      "value": "应用"
+    },
+    {
+      "name": "zl_edit_clip_rotate",
+      "value": "旋转"
+    },
+    {
+      "name": "zl_edit_clip_revert",
+      "value": "还原"
+    },
+    {
+      "name": "zl_edit_load_failed",
+      "value": "图片加载失败"
+    },
+    {
+      "name": "zl_picker_done",
+      "value": "完成"
+    },
+    {
+      "name": "zl_picker_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "zl_edit_filter_normal",
+      "value": "原图"
+    },
+    {
+      "name": "zl_edit_filter_chrome",
+      "value": "铬黄"
+    },
+    {
+      "name": "zl_edit_filter_fade",
+      "value": "褪色"
+    },
+    {
+      "name": "zl_edit_filter_instant",
+      "value": "冲印"
+    },
+    {
+      "name": "zl_edit_filter_process",
+      "value": "冲印2"
+    },
+    {
+      "name": "zl_edit_filter_transfer",
+      "value": "岁月"
+    },
+    {
+      "name": "zl_edit_filter_sepia",
+      "value": "怀旧"
+    },
+    {
+      "name": "zl_edit_filter_mono",
+      "value": "黑白"
+    },
+    {
+      "name": "zl_edit_brightness",
+      "value": "亮度"
+    },
+    {
+      "name": "zl_edit_contrast",
+      "value": "对比度"
+    },
+    {
+      "name": "zl_edit_saturation",
+      "value": "饱和度"
+    },
+    {
+      "name": "zl_preview_edit",
+      "value": "编辑"
+    },
+    {
+      "name": "zl_preview_video_badge",
+      "value": "视频"
+    },
+    {
+      "name": "zl_done_count",
+      "value": "完成 (%d)"
+    },
+    {
+      "name": "zl_album_all",
+      "value": "最近项目"
+    },
+    {
+      "name": "zl_album_unnamed",
+      "value": "相册"
+    },
+    {
+      "name": "zl_album_empty",
+      "value": "暂无图片或视频"
+    },
+    {
+      "name": "zl_preview",
+      "value": "预览"
+    },
+    {
+      "name": "zl_camera",
+      "value": "拍摄"
+    },
+    {
+      "name": "zl_camera_failed",
+      "value": "无法打开相机"
+    },
+    {
+      "name": "zl_select_limit",
+      "value": "最多选择 %d 项"
+    },
+    {
+      "name": "zl_select_mutual_exclusion",
+      "value": "图片与视频不能同时选择"
+    },
+    {
+      "name": "zl_select_video_duration",
+      "value": "不能选择超过 %d 秒的视频"
+    },
+    {
+      "name": "zl_select_video_count",
+      "value": "最多选择 %d 个视频"
+    },
+    {
+      "name": "zl_select_gif_disabled",
+      "value": "不能选择 GIF"
+    },
+    {
+      "name": "zl_permission_media_denied",
+      "value": "需要媒体访问权限"
+    },
+    {
+      "name": "zl_permission_camera_denied",
+      "value": "需要相机权限"
+    }
+  ]
+}

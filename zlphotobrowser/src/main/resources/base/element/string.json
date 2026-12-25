@@ -1,0 +1,200 @@
+{
+  "string": [
+    {
+      "name": "zl_edit_done",
+      "value": "Done"
+    },
+    {
+      "name": "zl_edit_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "zl_edit_draw",
+      "value": "Draw"
+    },
+    {
+      "name": "zl_edit_clip",
+      "value": "Crop"
+    },
+    {
+      "name": "zl_edit_text",
+      "value": "Text"
+    },
+    {
+      "name": "zl_edit_mosaic",
+      "value": "Mosaic"
+    },
+    {
+      "name": "zl_edit_filter",
+      "value": "Filter"
+    },
+    {
+      "name": "zl_edit_adjust",
+      "value": "Adjust"
+    },
+    {
+      "name": "zl_edit_eraser",
+      "value": "Eraser"
+    },
+    {
+      "name": "zl_edit_undo",
+      "value": "Undo"
+    },
+    {
+      "name": "zl_edit_redo",
+      "value": "Redo"
+    },
+    {
+      "name": "zl_edit_text_placeholder",
+      "value": "Enter text"
+    },
+    {
+      "name": "zl_edit_text_confirm",
+      "value": "OK"
+    },
+    {
+      "name": "zl_edit_text_remove_tip",
+      "value": "Drag here to remove"
+    },
+    {
+      "name": "zl_edit_clip_square",
+      "value": "1:1"
+    },
+    {
+      "name": "zl_edit_clip_free",
+      "value": "Free"
+    },
+    {
+      "name": "zl_edit_clip_apply",
+      "value": "Apply"
+    },
+    {
+      "name": "zl_edit_clip_rotate",
+      "value": "Rotate"
+    },
+    {
+      "name": "zl_edit_clip_revert",
+      "value": "Undo"
+    },
+    {
+      "name": "zl_edit_load_failed",
+      "value": "Failed to load image"
+    },
+    {
+      "name": "zl_picker_done",
+      "value": "Done"
+    },
+    {
+      "name": "zl_picker_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "zl_edit_filter_normal",
+      "value": "Normal"
+    },
+    {
+      "name": "zl_edit_filter_chrome",
+      "value": "Chrome"
+    },
+    {
+      "name": "zl_edit_filter_fade",
+      "value": "Fade"
+    },
+    {
+      "name": "zl_edit_filter_instant",
+      "value": "Instant"
+    },
+    {
+      "name": "zl_edit_filter_process",
+      "value": "Process"
+    },
+    {
+      "name": "zl_edit_filter_transfer",
+      "value": "Transfer"
+    },
+    {
+      "name": "zl_edit_filter_sepia",
+      "value": "Sepia"
+    },
+    {
+      "name": "zl_edit_filter_mono",
+      "value": "Mono"
+    },
+    {
+      "name": "zl_edit_brightness",
+      "value": "Brightness"
+    },
+    {
+      "name": "zl_edit_contrast",
+      "value": "Contrast"
+    },
+    {
+      "name": "zl_edit_saturation",
+      "value": "Saturation"
+    },
+    {
+      "name": "zl_preview_edit",
+      "value": "Edit"
+    },
+    {
+      "name": "zl_preview_video_badge",
+      "value": "Video"
+    },
+    {
+      "name": "zl_done_count",
+      "value": "Done (%d)"
+    },
+    {
+      "name": "zl_album_all",
+      "value": "Recents"
+    },
+    {
+      "name": "zl_album_unnamed",
+      "value": "Album"
+    },
+    {
+      "name": "zl_album_empty",
+      "value": "No photos or videos"
+    },
+    {
+      "name": "zl_preview",
+      "value": "Preview"
+    },
+    {
+      "name": "zl_camera",
+      "value": "Camera"
+    },
+    {
+      "name": "zl_camera_failed",
+      "value": "Unable to open camera"
+    },
+    {
+      "name": "zl_select_limit",
+      "value": "You can select up to %d items"
+    },
+    {
+      "name": "zl_select_mutual_exclusion",
+      "value": "Images and videos cannot be selected together"
+    },
+    {
+      "name": "zl_select_video_duration",
+      "value": "Videos longer than %d seconds cannot be selected"
+    },
+    {
+      "name": "zl_select_video_count",
+      "value": "You can select up to %d video(s)"
+    },
+    {
+      "name": "zl_select_gif_disabled",
+      "value": "GIF cannot be selected"
+    },
+    {
+      "name": "zl_permission_media_denied",
+      "value": "Media permission is required"
+    },
+    {
+      "name": "zl_permission_camera_denied",
+      "value": "Camera permission is required"
+    }
+  ]
+}

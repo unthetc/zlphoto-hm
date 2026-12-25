@@ -1,0 +1,19 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "ZLPhotoBrowser sample" },
+    { "name": "EntryAbility_label", "value": "ZL Sample" },
+    { "name": "perm_media_reason", "value": "Select photos and videos in the demo" },
+    { "name": "perm_camera_reason", "value": "Take photos in the demo" },
+    { "name": "sample_pick_images", "value": "Pick images (max 9)" },
+    { "name": "sample_pick_videos", "value": "Pick video (max 120s)" },
+    { "name": "sample_pick_mix", "value": "Images or video (mutex)" },
+    { "name": "sample_pick_avatar", "value": "Avatar 1:1" },
+    { "name": "sample_pick_theme", "value": "Pick with orange theme" },
+    { "name": "sample_edit", "value": "Edit last image" },
+    { "name": "sample_status_idle", "value": "Tap a button to start" },
+    { "name": "sample_result", "value": "Selected %d item(s)" },
+    { "name": "sample_cancelled", "value": "Cancelled" },
+    { "name": "sample_edited", "value": "Edited" },
+    { "name": "sample_pick_hint", "value": "Pick an image first" }
+  ]
+}

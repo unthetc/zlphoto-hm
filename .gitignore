@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.hvigor/
+.cxx/
+.test/
+.preview/
+node_modules/
+oh_modules/
+build/
+local.properties
+*.log
+**/BuildProfile.ets
