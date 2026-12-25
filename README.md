@@ -69,11 +69,17 @@ iOS 字段映射见 Android README 同表。
 
 ## 接入
 
-本地 HAR：
+中心仓审核通过后：
+
+```bash
+ohpm install zlphotobrowser_harmony
+```
+
+也可从 [GitHub Release 1.0.0](https://github.com/unthetc/zlphoto-hm/releases/tag/1.0.0) 下载 HAR：
 
 ```json5
 "dependencies": {
-  "zlphotobrowser_harmony": "file:../path/to/zlphotobrowser/zlphotobrowser"
+  "zlphotobrowser_harmony": "file:./libs/zlphotobrowser_harmony-1.0.0.har"
 }
 ```
 

@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "description": "HarmonyOS photo picker + image editor (ZLPhotoBrowser P0 subset).",
   "main": "src/main/ets/Index.ets",
-  "author": "",
+  "author": {
+    "name": "找事",
+    "url": "https://github.com/unthetc/zlphoto-hm"
+  },
+  "homepage": "https://github.com/unthetc/zlphoto-hm",
+  "repository": "https://github.com/unthetc/zlphoto-hm",
   "license": "Apache-2.0",
   "dependencies": {}
 }
